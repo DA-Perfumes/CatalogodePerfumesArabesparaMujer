@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Catálogo de Perfumes</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe4ec;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== PORTADA MODERNA ===== */
+.hero {
+    background: linear-gradient(135deg, #fbc2eb, #fcd5ce);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.logo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 10px 0;
+    color: #222;
+font-weight: bold;
+}
+
+.hero p {
+    color: #444;
+    margin-bottom: 20px;
+margin-bottom: 20px;
+font-size: 16px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #d4a94f;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #b8923f;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.price {
+    color: #ff4d88;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="hero">
+    <img src="imagenes/Foto.jpg" alt="Logo" class="logo">
+    <h1>DA Perfumes</h1>
+<p>Ventanas • Los Ríos • Ecuador</p>
+    <p>Perfumes árabes para mujer • Originales • Envíos</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Buscar perfume...">
+        <button onclick="buscarPerfume()">Buscar</button>
+    </div>
+</header>
+
+
+<div class="container">
+
+    <div class="card">
+        <img src="imagenes/Club-de-Nuit-Woman.jpg" alt="club de nuit woman">
+        <h3>Club de Nuit Woman</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Cítricos, Rosas, Amaderado, Fresco Especiado</p>
+  <a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Club%20de%20Nuit%20Woman%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+    <div class="card">
+        <img src="imagenes/Maleka.jpg" alt="Club de Nuit Maleka">
+        <h3>Club de Nuit Maleka</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Iris, Atalcando, Dulce, Afrutado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Club%20de%20Nuit%20Maleka%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>   
+</div>
+
+    <div class="card">
+        <img src="imagenes/Untold.jpg" alt="Club de Nuit Untold<">
+        <h3>Club de Nuit Untold</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Amaderado, Ámbar, Cálido Especiado, Floral Blanco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Club%20de%20Nuit%20Untold%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Millestone.jpg" alt="Club de Nuit Millestone<">
+        <h3>Club de Nuit Millestone</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Marino, Aromático, Afrutado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Club%20de%20Nuit%20Millestone%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Imperiale.jpg" alt="Club de Nuit white Imperiale<">
+        <h3>Club de Nuit White Imperiale</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Rosa, Avanillado, Fresco, Ámbar</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Club%20de%20Nuit%20White%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Yara.jpg" alt="Yara Lattafa<">
+        <h3>Yara Clásico</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Dulce, Avainilaldo, Tropical, Afrutado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Yara%20Clásico%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Candy.jpg" alt="Yara Candy Lattafa<">
+        <h3>Yara Candy</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Afrutado, Cítrico, Aromático</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Yara%20Candy%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Tous.jpg" alt="Yara Tous<">
+        <h3>Yara Tous</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Tropical, Dulce, Avainillado, Afrutado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Yara%20Tous%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Moi.jpg" alt="Yara Moi<">
+        <h3>Yara Moi</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Amaderado, Floral Blanco, Cálido Especiado, Caramelo</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Yara%20Moi%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Elixir.jpg" alt="Yara Elixir<">
+        <h3>Yara Elixir</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Caramelo, Floral Blanco, Dulce</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Yara%20Elixir%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/9am.jpg" alt="9am Rosado<">
+        <h3>9am Rosado</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Afrutado, Dulce, Ámbar</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%209%20am%20Rosado%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Confession.jpg" alt="Her Confession<">
+        <h3>Her Confession</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Floral Blanco, Ámbar, Cálido Especiado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Her%20Confession%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/RomeP.jpg" alt="Rome Paradox<">
+        <h3>Rome Paradox</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Floral, Dulce, Ámbar</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Rome%20Paradox%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Yum.jpg" alt="Yum Yum<">
+        <h3>Yum Yum</h3>
+        <p class="price">$80</p>
+        <p><strong>Notas de salida:</strong> Afrutado, Amaderado, Dulce, Floral Blanco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Yum%20Yum%0A-%20100%20ml%0A-%20Precio:%20$80,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/bliss.jpg" alt="Island Bliss<">
+        <h3>Island Bliss</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Coco, Dulce, Afrutado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Island%20Bliss%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Breeze.jpg" alt="Island Breeze<">
+        <h3>Island Breeze</h3>
+        <p class="price">$85</p>
+        <p><strong>Notas de salida:</strong> Afrutado, Atalcado, Rosas, Dulce</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Island%20Breeze%0A-%20100%20ml%0A-%20Precio:%20$85,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Bon.jpg" alt="Bon Bon<">
+        <h3>Bon Bon</h3>
+        <p class="price">$85</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Fresco, Afrutado, Verde</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Bon%20Bon%0A-%20100%20ml%0A-%20Precio:%20$85,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Layaan.jpg" alt="Layaan<">
+        <h3>Layaan</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Floral Blanco, Fresco, Cítrico, Verde</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Layaan%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Victoria.jpg" alt="Victoria Lattafa<">
+        <h3>Victoria</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Cítrico, Floral Blanco, Dulce</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Victoria%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Fakhar.jpg" alt="Fakhar Rose<">
+        <h3>Fakhar Rose</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Floral Blanco, Afrutados, Dulce, Amaderado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Fakhar%20Rose%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Fursan.jpg" alt="Fursan Blanco<">
+        <h3>Fursan Blanco</h3>
+        <p class="price">$45</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Coco, Dulce, Fresco Especiado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Fursan%20Blanco%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Haya.jpg" alt="Haya<">
+        <h3>Haya</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Floral Blanco, Afrutados, Dulce</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Haya%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Pink.jpg" alt="Rave Now Pink<">
+        <h3>Rave Now Pink</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Dulce, Afrutado, Avainillaod, Floral Blanco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Rave%20Now%20Pink%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Delilah.jpg" alt="Delilah Maison Alhambra<">
+        <h3>Delilah Maison Alhambra</h3>
+        <p class="price">$45</p>
+        <p><strong>Notas de salida:</strong> Rosas, Florales, Afrutados, Fresco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Delilah%20Maison%20Alhambra%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Blanc.jpg" alt="Delilah Blanc Maison Alhambra<">
+        <h3>Delilah Blanc Maison Alhambra</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Dulce, Afrutado, Floral Blanco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Delilah%20Blac%20Maison%20Alhambra%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/arabia.jpg" alt="Ameerat AL Arab<">
+        <h3>Ameerat AL Arab</h3>
+        <p class="price">$45</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Floral Blanco, Amaderado, fresco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Ameerat%20Al%20Arab%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/rosadp.jpg" alt="Ameerat Al Arab Prive Rose<">
+        <h3>Ameerat Al Arab Prive Rose</h3>
+        <p class="price">$45</p>
+        <p><strong>Notas de salida:</strong> Rosa, Dulce, Afrutado, Ámbar</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Ameerat%20Al%20%20Arab%20Prive%20Rose%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Eclaire.jpg" alt="Eclaire<">
+        <h3>Eclaire</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Dulce, Avainillado, Caramelo, Amielado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Eclaire%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/banoffi.jpg" alt="Eclaire Banoffi<">
+        <h3>Eclaire Banoffi</h3>
+        <p class="price">$65</p>
+        <p><strong>Notas de salida:</strong> Dulce, Avainillado, Afrutado, Tropical</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Eclaire%20Banoffi%0A-%20100%20ml%0A-%20Precio:%20$65,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/pistache.jpg" alt="Eclaire Pistache<">
+        <h3>Eclaire Pistache</h3>
+        <p class="price">$65</p>
+        <p><strong>Notas de salida:</strong> Dulce, Avainillado, Cacao, Amaderado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Eclaire%20Pistache%0A-%20100%20ml%0A-%20Precio:%20$65,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/adyssey.jpg" alt="Odyssey Candee<">
+        <h3>Odyssey Candee</h3>
+        <p class="price">$60</p>
+        <p><strong>Notas de salida:</strong> Afrutado, Dulce, Caramelo, Cálido Especiado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Odyssey%20Candee%0A-%20100%20ml%0A-%20Precio:%20$60,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/blush.jpg" alt="Marshmallow Blush PARIS CORNER<">
+        <h3>Marshmallow Blush Paris Corner</h3>
+        <p class="price">$80</p>
+        <p><strong>Notas de salida:</strong> Dulce, Afrutado, Atalcado, Cítrico</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Marshmallow%20Blush%20Paris%20Corner%0A-%20100%20ml%0A-%20Precio:%20$80,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/dubai.jpg" alt="Delicacy Cotton Candy<">
+        <h3>Delicacy Cotton Candy</h3>
+        <p class="price">$70</p>
+        <p><strong>Notas de salida:</strong> Rosas, Avainillado, Dulce, Afrutados</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Delicacy%20Cotton%20Candy%0A-%20100%20ml%0A-%20Precio:%20$70,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/Baie.jpg" alt="Vulcan Baie<">
+        <h3>Vulcan Baie French Avenue</h3>
+        <p class="price">$80</p>
+        <p><strong>Notas de salida:</strong> Afrutados, Dulce, Aromático, Fresco Especiado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Vulcan%20Baie%20French%20Avenue%0A-%20100%20ml%0A-%20Precio:%20$80,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/party.jpg" alt="My Party de Maison Alhambra<">
+        <h3>My Party de Maison Alhambra</h3>
+        <p class="price">$45</p>
+        <p><strong>Notas de salida:</strong> Afrutados, Floral Blanco, Cítrico </p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20My%20Party%20de%Maison%20Alhambra%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/moiselle.jpg" alt="Como Moiselle de Maison Alhambra<">
+        <h3>Como Moiselle de Maison Alhambra</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Cítrico, Amaderado, Dulce, Aromático</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Como%20Moiselle%20de%Maison%20Alhambra%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/shimmer.jpg" alt="Pink Shimmer Secret de Maison Alhambra<">
+        <h3>Pink Shimmer Secret de Maison Alhambra</h3>
+        <p class="price">$45</p>
+        <p><strong>Notas de salida:</strong> Afrutados, Dulce, Florales, Fresco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Pink%20Shimmer%20Secret%20de%Maison%20Alhambra%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/femme.jpg" alt="B.A.D. Femme Maison Alhambra<">
+        <h3>B.A.D. Femme de Maison Alhambra</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Dulce, Floral Blanco, Amaderado, Cálido Especiado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20B.A.D%20Femme%20de%Maison%20Alhambra%0A-%20100%20ml%0A-%20Precio:%20$45,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/glory.jpg" alt="Bade'e Al Oud Honor & Glory<">
+        <h3>Bade'e Al Oud Honor & Glory</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Dulce, Cálido Especiado, Afrutados, Avainillado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Bade'e%20Al%20Oud%20Honor%20&%20Glory%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/sublime.jpg" alt="Bade'e Al Oud Sublime<">
+        <h3>Bade'e Al Oud Sublime</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Afrutado, Fresco, Tropical, Rosas</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Bade'e%20Al%20Oud%20Sublime%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/mayar.jpg" alt="Mayar Lattafa Perfumes<">
+        <h3>Mayar</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Afrutado, Rosas, Dulce, Fresco</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Mayar%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/cherry.jpg" alt="Mayar Cherry Intense<">
+        <h3>Mayar Cherry Intense</h3>
+        <p class="price">$50</p>
+        <p><strong>Notas de salida:</strong> Cacao, Dulce, Cálido Especiado, Afrutados</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Mayar%20Cherry%20Intense%0A-%20100%20ml%0A-%20Precio:%20$50,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/atheeri.jpg" alt="Atheeri<">
+        <h3>Atheeri</h3>
+        <p class="price">$65</p>
+        <p><strong>Notas de salida:</strong> Cacao, Dulce, Cálido Especiado, Afrutados</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Atheeri%0A-%20100%20ml%0A-%20Precio:%20$65,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/angham.jpg" alt="Angham<">
+        <h3>Angham</h3>
+        <p class="price">$65</p>
+        <p><strong>Notas de salida:</strong> Avainillado, Dulce, Lavanda, Fresco Especiado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Angham%0A-%20100%20ml%0A-%20Precio:%20$65,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/white.jpg" alt="Musamam White Intense<">
+        <h3>Musamam White Intense</h3>
+        <p class="price">$75</p>
+        <p><strong>Notas de salida:</strong> Amaderado, Cálido Especiado, Coco, Dulce</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Musamam%20White%20Intense%0A-%20100%20ml%0A-%20Precio:%20$75,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/afeef.jpg" alt="Afeef<">
+        <h3>Afeef</h3>
+        <p class="price">$65</p>
+        <p><strong>Notas de salida:</strong> Floral Blanco, Dulce, Amaderado, Cítrico</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Afeef%0A-%20100%20ml%0A-%20Precio:%20$65,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+
+<div class="card">
+        <img src="imagenes/morado.jpg" alt="Tag Her Donna Colorata<">
+        <h3>Tag Her Donna Colorata</h3>
+        <p class="price">$70</p>
+        <p><strong>Notas de salida:</strong> Floral Blanco, Cítrico, Afrutados, Avainillado</p>
+<a class="btn-whatsapp" href="https://wa.me/593962774508?text=Hola,%20estoy%20interesado%20en%20este%20perfume:%0A-%20Tag%20Her%20Donna%20Colorata%0A-%20100%20ml%0A-%20Precio:%20$70,00%0A%0A%C2%BFEst%C3%A1%20disponible%3F" target="_blank">
+    Pedir por WhatsApp
+</a>
+    </div>
+</div>
+<script>
+const input = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".card");
+
+input.addEventListener("keyup", function() {
+    let filtro = input.value.toLowerCase();
+
+    cards.forEach(card => {
+        let texto = card.innerText.toLowerCase();
+
+        if (texto.includes(filtro)) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+});
+</script>
+</body>
+</html>
